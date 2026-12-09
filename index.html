@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HML Uploader – Desktop video uploader for YouTube and TikTok</title>
+<meta name="description" content="HML Uploader is a desktop tool that uploads the owner's own videos to their own YouTube and TikTok accounts in full quality.">
+<link rel="icon" href="icon.svg">
+<style>
+:root{--bg:#F4F1EA;--ink:#1E1B16;--muted:#5A5347;--side:#1F2A2E;--accent:#C9822B;--card:#fff;--line:#DDD6C8}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:var(--side);color:#F4F1EA}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:#F4F1EA;text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:8px}
+nav a{color:#E9DCC4;text-decoration:none;margin-left:18px;font-size:15px}
+.hero{display:flex;align-items:center;gap:32px;padding:56px 0 64px}
+.hero img{width:132px;height:132px;border-radius:24px;flex:none}
+.hero h1{font-size:44px;line-height:1.1;margin:0 0 12px}
+.hero p{font-size:19px;color:#D9D2C4;margin:0;max-width:560px}
+main{padding:48px 0}
+h2{font-size:26px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+ol{padding-left:22px;margin:0 0 48px}ol li{margin-bottom:8px}
+.note{background:#fff;border-left:4px solid var(--accent);padding:16px 20px;border-radius:8px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:14px}
+footer a{color:#8A4B12;margin-right:16px}
+@media (max-width:700px){.hero{flex-direction:column;align-items:flex-start;gap:20px}.hero h1{font-size:34px}.grid{grid-template-columns:1fr}nav a{margin-left:12px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="icon.svg" alt="HML Uploader logo">HML Uploader</a>
+    <nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+  </div>
+  <div class="wrap hero">
+    <img src="icon.svg" alt="HML Uploader app icon">
+    <div>
+      <h1>HML Uploader</h1>
+      <p>A private desktop tool that uploads the owner's own videos to their own TikTok account.</p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+<main>
+  <h2>What HML Uploader does</h2>
+  <div class="grid">
+    <div class="card"><h3>Full quality</h3><p>HML Uploader sends the finished video file unchanged, in chunks, so large files keep their full resolution and quality.</p></div>
+    <div class="card"><h3>TikTok and YouTube</h3><p>HML Uploader publishes to the owner's own TikTok account (TikTok Content Posting API) and YouTube channel (YouTube Data API).</p></div>
+    <div class="card"><h3>Owner in control</h3><p>Nothing is posted automatically. Caption, privacy level, comments, duet, stitch and disclosure settings are chosen by the owner before each post.</p></div>
+  </div>
+
+  <h2>How HML Uploader works</h2>
+  <ol>
+    <li>The owner connects their own TikTok account once with "Log in with TikTok" (Login Kit).</li>
+    <li>In HML Uploader the owner selects a video on their computer and sees a preview.</li>
+    <li>The owner writes the caption and chooses the privacy level and interaction settings offered by TikTok.</li>
+    <li>After the owner confirms TikTok's Music Usage Confirmation and clicks "Post", HML Uploader uploads the file and shows the publishing status.</li>
+  </ol>
+
+  <div class="note">HML Uploader is a desktop application that runs on its owner's own computer. It is not a public service: this website offers no sign-up, no user accounts and no uploads. Access tokens stay encrypted on the owner's computer. Details: <a href="privacy.html">HML Uploader Privacy Policy</a>.</div>
+</main>
+<footer>
+  <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="https://github.com/philliuwellington/hml-uploader/issues">Contact</a>
+  <div>© 2026 HML Uploader</div>
+</footer>
+</div>
+</body>
+</html>
